@@ -1,0 +1,26 @@
+# API Booking Lapangan
+
+Backend Express, Sequelize, PostgreSQL: auth (access + refresh token), role admin/user, CRUDS 5 fitur, Swagger, chatbot.
+
+## Menjalankan
+1. `npm install`
+2. Salin `.env.example` menjadi `.env`, isi nilainya, buat database PostgreSQL.
+3. `npm run db:setup`, lalu `npm start`.
+4. Swagger: `/api-docs`. Chatbot: `/chat` (butuh `GEMINI_API_KEY` dari Google AI Studio).
+
+## Relasi
+Venue 1-N Court 1-N Schedule 1-N Booking N-1 User; User 1-N Review N-1 Court.
+
+## Hak akses
+| Fitur | User | Admin |
+|---|---|---|
+| Venue, Court, Schedule | lihat | CRUD |
+| Booking | milik sendiri, hanya bisa membatalkan | semua |
+| Review | lihat semua, ubah milik sendiri | semua |
+
+## Deploy (Supabase + Vercel)
+1. Ambil connection string **transaction pooler** Supabase, pasang di `.env` lokal dengan `DB_SSL=true`, jalankan `npm run db:setup`.
+2. Push ke GitHub, import di Vercel, isi semua environment variable.
+
+## Progress mingguan
+- Minggu 1: setup, uji coba API dan chatbot di lokal, commit kode backend per bagian.
