@@ -24,3 +24,7 @@ Venue 1-N Court 1-N Schedule 1-N Booking N-1 User; User 1-N Review N-1 Court.
 
 ## Progress mingguan
 - Minggu 1: setup, uji coba API dan chatbot di lokal, commit kode backend per bagian.
+
+## Dokumen
+- ERD:https://docs.google.com/document/d/10SJHSYWwSeyusafQMSI7ZzlcvvFphw8P26wIlTKeI-w/edit?usp=sharing
+- Use Case:https://docs.google.com/document/d/1AvCIpzlbHLNgs7ZQgnL0nM5BHcFDE78rW1Av5RvQTb0/edit?usp=sharing
