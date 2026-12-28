@@ -4,7 +4,6 @@ Backend Express, Sequelize, PostgreSQL: auth (access + refresh token), role admi
 
 ## Menjalankan
 1. `npm install`
-2. Salin `.env.example` menjadi `.env`, isi nilainya, buat database PostgreSQL.
 3. `npm run db:setup`, lalu `npm start`.
 4. Swagger: `/api-docs`. Chatbot: `/chat` (butuh `GEMINI_API_KEY` dari Google AI Studio).
 
@@ -28,3 +27,4 @@ Venue 1-N Court 1-N Schedule 1-N Booking N-1 User; User 1-N Review N-1 Court.
 ## Dokumen
 - ERD:https://docs.google.com/document/d/10SJHSYWwSeyusafQMSI7ZzlcvvFphw8P26wIlTKeI-w/edit?usp=sharing
 - Use Case:https://docs.google.com/document/d/1AvCIpzlbHLNgs7ZQgnL0nM5BHcFDE78rW1Av5RvQTb0/edit?usp=sharing
+- SRS: LINK_SRS:https://docs.google.com/document/d/1RpuANaOvRzec9nKt5WB5k687u5t3hWwh/edit?usp=sharing&ouid=105278706383681017639&rtpof=true&sd=true
